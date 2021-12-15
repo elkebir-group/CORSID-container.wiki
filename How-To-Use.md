@@ -4,9 +4,11 @@
 3. [Scripts & Dockerfiles](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#Scripts-&-Dockerfiles)
 
 ## Overview
-This wiki contains information on how to run CORSID and CORSID-Viz on a Docker container. After building the CORSID and CORSID_Viz Docker images, you can call `workflow.sh` to run the entire workflow from start to finish.
+This wiki contains information on how to run CORSID and CORSID-Viz on a Docker container. After building the CORSID and CORSID_Viz Docker images, you can call `workflow.sh` to run the entire workflow from start to finish. 
 
 The workflow of the scripts is the following: `CORSID` &#8594; `CORSID-Viz` &#8594; `BLAST`
+
+After CORSID finishes, the output is passed to [CORSID-viz](https://github.com/elkebir-group/CORSID-viz)
 
 ## Requirements
 ### To Install
@@ -15,7 +17,20 @@ To use the scripts and Dockerfiles, you will need to have Docker installed on yo
 
 ### File/Directory Structure
 
+You will need the following directory structure for the full CORSID workflow to execute successfully. Currently, we are using sequence `NC_045512` but will be making modifications later to support more sequences.
 
+```
+project
+│   build_corsid.sh
+│   build_corsid_viz.sh
+│   corsid.dockerfile
+│   corsid_viz.Dockerfile
+│   workflow.sh    
+│
+└───test
+    │   NC_045512.fasta
+    │   NC_045512.gff
+```
 
 ## Scripts & Dockerfiles
 ### workflow.sh
