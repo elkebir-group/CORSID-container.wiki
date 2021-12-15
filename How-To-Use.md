@@ -1,6 +1,6 @@
 ## Contents
 1. [Overview](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#Scripts/Overview)
-2. [Requirements](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#Requirements)
+2. [Requirements](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#scripts--dockerfiles)
 3. [Scripts & Dockerfiles](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#Scripts-&-Dockerfiles)
 
 ## Overview
