@@ -14,11 +14,11 @@
 
     1. [build_corsid.sh](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#build_corsidsh)
 
-    2. [corsid.dockerfile](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#directory-structure)
+    2. [corsid.dockerfile](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#corsiddockerfile)
 
     1. [build_corsid_viz.sh](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#build_corsid_vizsh)
 
-    2. [corsid_viz.Dockerfile](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#directory-structure)
+    2. [corsid_viz.Dockerfile](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#corsid_vizdockerfile)
 
 
 
