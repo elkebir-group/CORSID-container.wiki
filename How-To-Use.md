@@ -37,9 +37,16 @@ project
 After building the CORSID and CORSID_Viz Docker images, `workflow.sh` can be run to start the full CORSID workflow from CORSID to the interactive visualization to BLAST.
 
 ### build_corsid.sh
+This script will run the Docker `build` command needed to build the corresponding Docker image for CORSID
+
 ### corsid.dockerfile
+This Dockerfile corresponds to the image needed to run CORSID.
+
 ### build_corsid_viz.sh
+This script will run the Docker `build` command needed to build the corresponding Docker image for CORSID-viz
+
 ### corsid_viz.Dockerfile
+This Dockerfile corresponds to the image needed to run CORSID-viz after receiving output from the CORSID Docker image.
 
 
 
