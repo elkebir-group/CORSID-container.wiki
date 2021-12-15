@@ -48,6 +48,8 @@ This script will run the Docker `build` command needed to build the correspondin
 ### corsid_viz.Dockerfile
 This Dockerfile corresponds to the image needed to run CORSID-viz after receiving output from the CORSID Docker image.
 
+If this Docker image is run through `workflow.sh` and the CORSID image fails to run, this will not be run.
+
 
 
 
