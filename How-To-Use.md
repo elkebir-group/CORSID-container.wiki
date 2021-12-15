@@ -8,7 +8,7 @@ This wiki contains information on how to run CORSID and CORSID-Viz on a Docker c
 
 The workflow of the scripts is the following: `CORSID` &#8594; `CORSID-Viz` &#8594; `BLAST`
 
-After CORSID finishes, the output is passed to [CORSID-viz](https://github.com/elkebir-group/CORSID-viz)
+After CORSID finishes, the output is passed to [CORSID-viz](https://github.com/elkebir-group/CORSID-viz) and run through [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi).
 
 ## Requirements
 ### To Install
