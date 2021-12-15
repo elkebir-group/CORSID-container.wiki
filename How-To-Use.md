@@ -1,6 +1,12 @@
 ## Contents
+
 1. [Overview](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#Overview)
+
 2. [Requirements](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#Requirements)
+
+    1.[To Install](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/_edit#to-install)
+    2.[Directory Structure](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/_edit#directory-structure)
+
 3. [Scripts & Dockerfiles](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#scripts--dockerfiles)
 
 ## Overview
@@ -15,7 +21,7 @@ After CORSID finishes, the output is passed to [CORSID-viz](https://github.com/e
 
 To use the scripts and Dockerfiles, you will need to have Docker installed on your machine.
 
-### File/Directory Structure
+### Directory Structure
 
 You will need the following directory structure for the full CORSID workflow to execute successfully. Currently, we are using sequence `NC_045512` but will be making modifications later to support more sequences.
 
