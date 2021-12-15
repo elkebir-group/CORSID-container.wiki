@@ -8,11 +8,11 @@ This wiki contains information on how to run CORSID and CORSID-Viz on a Docker c
 The workflow of the scripts is the following: `CORSID` &#8594; `CORSID-Viz` &#8594; `BLAST`
 
 ## Scripts & Dockerfiles
-###workflow.sh
-- ```build_corsid.sh```
-- ```corsid.dockerfile```
-- ```build_corsid_viz.sh```
-- ```corsid_viz.Dockerfile```
+### workflow.sh
+### build_corsid.sh
+### corsid.dockerfile
+### build_corsid_viz.sh
+### corsid_viz.Dockerfile
 
 
 
