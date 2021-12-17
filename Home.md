@@ -2,25 +2,25 @@ Welcome to the CORSID-container wiki! This wiki is a brief tutorial on how to us
 
 ## Contents
 
-1. [Overview](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#Overview)
+1. [Overview](https://github.com/elkebir-group/CORSID-container/wiki/#Overview)
 
-2. [Requirements](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#Requirements)
+2. [Requirements](https://github.com/elkebir-group/CORSID-container/wiki/#Requirements)
 
-    1. [To Install](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#to-install)
+    1. [To Install](https://github.com/elkebir-group/CORSID-container/wiki#to-install)
 
-    2. [Directory Structure](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#directory-structure)
+    2. [Directory Structure](https://github.com/elkebir-group/CORSID-container/wiki/#directory-structure)
 
-3. [Scripts & Dockerfiles](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#scripts--dockerfiles)
+3. [Scripts & Dockerfiles](https://github.com/elkebir-group/CORSID-container/wiki/#scripts--dockerfiles)
 
-    1. [workflow.sh](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use#workflowsh)
+    1. [workflow.sh](https://github.com/elkebir-group/CORSID-container/wiki/#workflowsh)
 
-    1. [build_corsid.sh](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#build_corsidsh)
+    1. [build_corsid.sh](https://github.com/elkebir-group/CORSID-container/wiki/#build_corsidsh)
 
-    2. [corsid.dockerfile](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#corsiddockerfile)
+    2. [corsid.dockerfile](https://github.com/elkebir-group/CORSID-container/wiki/#corsiddockerfile)
 
-    1. [build_corsid_viz.sh](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#build_corsid_vizsh)
+    1. [build_corsid_viz.sh](https://github.com/elkebir-group/CORSID-container/wiki/#build_corsid_vizsh)
 
-    2. [corsid_viz.Dockerfile](https://github.com/elkebir-group/CORSID-container/wiki/How-To-Use/#corsid_vizdockerfile)
+    2. [corsid_viz.Dockerfile](https://github.com/elkebir-group/CORSID-container/wiki/#corsid_vizdockerfile)
 
 
 
